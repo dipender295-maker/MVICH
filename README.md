@@ -315,7 +315,6 @@ The six methods use the same within-family target folds and evaluation measures.
 | Recall | 0.76 |
 | F1-score | 0.56 |
 
-Precision, recall and F1-score are reported only as averages for MVICH.
 
 ### Comparison with six baselines
 
